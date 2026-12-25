@@ -32,6 +32,7 @@ and used by real users, not just demos.
 | 🤖 Telegram bots | ☁️ Cloudflare Workers | ✨ AI automation |
 |---|---|---|
 | Shops, subscriptions, payments, admin panels, stock & notifications | APIs, proxies, edge services, scheduled jobs, databases | Chatbots, content pipelines, workflow automation, small SaaS tools |
+| **From $350** | **From $300** | **From $350** |
 
 ## 🧰 Stack
 
@@ -54,7 +55,8 @@ and used by real users, not just demos.
 - **Small, fast, tested releases** — progress you can run, not screenshots
 - **Daily updates** with concrete milestones
 - **Clean handover** — code, docs and deployment notes
-- **Payment in USDT / USDC** — milestone-based, demo before final payment
+- **Payment in USDT / USDC** — milestone-based (30/40/30), demo before final payment
+- **Paid trial** — start with a small testable piece for $50–100 before the full build
 - **Contact** — [message the project bot](https://t.me/QorvhexContactBot) and get a reply within one business day
 
 <div align="center">
