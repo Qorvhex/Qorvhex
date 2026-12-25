@@ -6,6 +6,8 @@
 
 <img src="assets/badges.svg" alt="Open to freelance · GitHub stars · Telegram bots · Cloudflare Workers"/>
 
+**[💬 Start a project on Telegram](https://t.me/QorvhexContactBot)** · USDT / USDC accepted
+
 </div>
 
 ## 👋 About
@@ -52,6 +54,8 @@ and used by real users, not just demos.
 - **Small, fast, tested releases** — progress you can run, not screenshots
 - **Daily updates** with concrete milestones
 - **Clean handover** — code, docs and deployment notes
+- **Payment in USDT / USDC** — milestone-based, demo before final payment
+- **Contact** — [message the project bot](https://t.me/QorvhexContactBot) and get a reply within one business day
 
 <div align="center">
 
