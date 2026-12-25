@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="44" viewBox="0 0 760 44" role="img" aria-label="Intro">
+  <style>
+    .line { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 20px; font-weight: 600; fill: #0EA5A4; opacity: 0; }
+    .caret { fill: #0EA5A4; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .l0 { animation: show0 13.6s linear infinite; }
+    @keyframes show0 { 0%, 0.00% { opacity: 0; } 1.84%, 22.43% { opacity: 1; } 25.00%, 100% { opacity: 0; } }
+    .l1 { animation: show1 13.6s linear infinite; }
+    @keyframes show1 { 0%, 25.00% { opacity: 0; } 26.84%, 47.43% { opacity: 1; } 50.00%, 100% { opacity: 0; } }
+    .l2 { animation: show2 13.6s linear infinite; }
+    @keyframes show2 { 0%, 50.00% { opacity: 0; } 51.84%, 72.43% { opacity: 1; } 75.00%, 100% { opacity: 0; } }
+    .l3 { animation: show3 13.6s linear infinite; }
+    @keyframes show3 { 0%, 75.00% { opacity: 0; } 76.84%, 97.43% { opacity: 1; } 100.00%, 100% { opacity: 0; } }
+  </style>
+  <text class="line l0" x="380" y="29" text-anchor="middle">I build Telegram bots that run in production</text>
+  <text class="line l1" x="380" y="29" text-anchor="middle">Shops, payments and admin panels, end to end</text>
+  <text class="line l2" x="380" y="29" text-anchor="middle">Edge services on Cloudflare Workers</text>
+  <text class="line l3" x="380" y="29" text-anchor="middle">AI automation for real workflows</text>
+</svg>

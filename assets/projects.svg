@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="272" viewBox="0 0 920 272" role="img" aria-label="Selected work">
+  <g>
+    <rect x="0" y="0" width="452" height="128" rx="12" fill="#11161D" stroke="#30363D"/>
+    <rect x="0" y="0" width="5" height="128" rx="2.5" fill="#0EA5A4"/>
+    <text x="22" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0EA5A4">TWP</text>
+    <text x="430" y="36" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">★ 231</text>
+    <text x="22" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA7B4">Telegram Worker Proxy core, actively maintained</text>
+    <circle cx="28" cy="108" r="6" fill="#F1E05A"/>
+    <text x="42" y="113" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">JavaScript</text>
+    <text x="150" y="113" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">⑂ 31 forks</text>
+  </g>
+  <g>
+    <rect x="468" y="0" width="452" height="128" rx="12" fill="#11161D" stroke="#30363D"/>
+    <rect x="468" y="0" width="5" height="128" rx="2.5" fill="#0EA5A4"/>
+    <text x="490" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0EA5A4">Bifrost</text>
+    <text x="898" y="36" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">★ 41</text>
+    <text x="490" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA7B4">Ultra-lightweight Android bridge routing Telegram traffic</text><text x="490" y="85" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA7B4">through Cloudflare Workers, without VpnService</text>
+    <circle cx="496" cy="108" r="6" fill="#A97BFF"/>
+    <text x="510" y="113" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">Kotlin</text>
+    <text x="618" y="113" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">⑂ 4 forks</text>
+  </g>
+  <g>
+    <rect x="0" y="144" width="452" height="128" rx="12" fill="#11161D" stroke="#30363D"/>
+    <rect x="0" y="144" width="5" height="128" rx="2.5" fill="#0EA5A4"/>
+    <text x="22" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0EA5A4">QobearVPN</text>
+    <text x="430" y="180" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">★ 23</text>
+    <text x="22" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA7B4">Android VPN client</text>
+    <circle cx="28" cy="252" r="6" fill="#A97BFF"/>
+    <text x="42" y="257" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">Kotlin</text>
+    <text x="150" y="257" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">⑂ 1 forks</text>
+  </g>
+  <g>
+    <rect x="468" y="144" width="452" height="128" rx="12" fill="#11161D" stroke="#30363D"/>
+    <rect x="468" y="144" width="5" height="128" rx="2.5" fill="#0EA5A4"/>
+    <text x="490" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0EA5A4">CloudPress</text>
+    <text x="898" y="180" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">★ 21</text>
+    <text x="490" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA7B4">Tooling for Cloudflare workflows</text>
+    <circle cx="496" cy="252" r="6" fill="#F1E05A"/>
+    <text x="510" y="257" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">JavaScript</text>
+    <text x="618" y="257" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">⑂ 2 forks</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="196" viewBox="0 0 920 196" role="img" aria-label="GitHub in numbers">
+  <rect width="920" height="196" rx="14" fill="#11161D" stroke="#30363D"/>
+  <text x="28" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0EA5A4">GitHub in numbers</text>
+  <text x="28" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E6EDF3">348</text>
+  <text x="28" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">Total stars</text>
+  <text x="146" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E6EDF3">7</text>
+  <text x="146" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">Public repos</text>
+  <text x="264" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E6EDF3">42</text>
+  <text x="264" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">Total forks</text>
+  <text x="382" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#E6EDF3">19</text>
+  <text x="382" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">Followers</text>
+  <line x1="512" y1="24" x2="512" y2="172" stroke="#30363D"/>
+  <text x="540" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">Top languages</text>
+  <text x="540" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">JavaScript</text>
+  <rect x="628" y="58" width="210" height="10" rx="5" fill="#30363D"/>
+  <rect x="628" y="58" width="152" height="10" rx="5" fill="#F1E05A"/>
+  <text x="850" y="70" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">72%</text>
+  <text x="540" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">Kotlin</text>
+  <rect x="628" y="84" width="210" height="10" rx="5" fill="#30363D"/>
+  <rect x="628" y="84" width="39" height="10" rx="5" fill="#A97BFF"/>
+  <text x="850" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">18%</text>
+  <text x="540" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">HTML</text>
+  <rect x="628" y="110" width="210" height="10" rx="5" fill="#30363D"/>
+  <rect x="628" y="110" width="16" height="10" rx="5" fill="#E34C26"/>
+  <text x="850" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">7%</text>
+  <text x="540" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">Python</text>
+  <rect x="628" y="136" width="210" height="10" rx="5" fill="#30363D"/>
+  <rect x="628" y="136" width="6" height="10" rx="5" fill="#3572A5"/>
+  <text x="850" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#9AA7B4">2%</text>
+</svg>

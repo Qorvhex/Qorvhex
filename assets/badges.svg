@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="692" height="46" viewBox="0 0 692 46" role="img" aria-label="Highlights">
+  <g>
+    <rect x="8" y="6" width="165" height="34" rx="6" fill="#0EA5A4"/>
+    <text x="91" y="28" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Open to · Freelance</text>
+  </g>
+  <g>
+    <rect x="185.2" y="6" width="165" height="34" rx="6" fill="#0E2A47"/>
+    <text x="268" y="28" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">348+ · GitHub Stars</text>
+  </g>
+  <g>
+    <rect x="362.4" y="6" width="132" height="34" rx="6" fill="#229ED9"/>
+    <text x="429" y="28" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Telegram · Bots</text>
+  </g>
+  <g>
+    <rect x="506.79999999999995" y="6" width="173" height="34" rx="6" fill="#F38020"/>
+    <text x="594" y="28" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Cloudflare · Workers</text>
+  </g>
+</svg>
