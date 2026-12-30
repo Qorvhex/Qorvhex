@@ -23,7 +23,7 @@
     <rect x="0" y="144" width="452" height="128" rx="12" fill="#11161D" stroke="#30363D"/>
     <rect x="0" y="144" width="5" height="128" rx="2.5" fill="#0EA5A4"/>
     <text x="22" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#0EA5A4">QobearVPN</text>
-    <text x="430" y="180" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">★ 23</text>
+    <text x="430" y="180" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#E6EDF3">★ 24</text>
     <text x="22" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9AA7B4">Android VPN client</text>
     <circle cx="28" cy="252" r="6" fill="#A97BFF"/>
     <text x="42" y="257" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9AA7B4">Kotlin</text>
